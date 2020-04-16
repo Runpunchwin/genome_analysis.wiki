@@ -1,0 +1,10 @@
+On this page I will summarize what I have been doing each week.
+
+## Week 13 - 23/3-29/3
+First introductory week. This week consisted of setup and meeting the people with the same project. 
+## Week 14 - 30/3-5/4
+During this week I performed the quality control (QC) of the reads in the raw data. I also started looking into the trimming of RNA, but did not get a satisfactory quality level of my trimmed reads. 
+## Week 15 - 6/4-12/4
+Easter break
+## Week 16 - 13/4-19/4
+I finished the trimming of the RNA-reads, and got a satisfactory result from the QC of the trimmed reads. After that I finished the assembly of the DNA-reads. 
