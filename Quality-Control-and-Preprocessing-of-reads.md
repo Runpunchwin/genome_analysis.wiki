@@ -1,3 +1,3 @@
 # Introduction
-
-# 
+When working with reads we need to check the quality of them using FastQC, which outputs a HTML-report. This is an important step since the quality may differ between the reads. If some reads with suboptimal quality are present in the dataset, it might lead to bad results. FastQC will generate a report that gives an easy way to check if there are any issues with the reads that might need a solution before continuing. If something is wrong certain reads might need to be removed before performing the next analysis. This can be performed both before and after the preprocessing of the reads. Since this project is working with reads from Illumina, it will be necessary to remove adapters by trimming the data using Trimmomatic. This will remove the mentioned adapters and make sure the data are preprocessed for the next step. Normally this would have been performed on the DNA data as well, however this is not necessary in this project since our DNA data is already trimmed.
+# Method
