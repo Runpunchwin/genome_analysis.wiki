@@ -5,3 +5,15 @@ First a Quality Control (QC) of the raw reads were performed using FastQC accord
 # Result
 
 # Discussion
+## Questions about the QC of reads
+What is the structure of a FASTQ file?
+How is the quality of the data stored in the FASTQ files? How are paired reads
+identified?
+How is the quality of your data?
+What can generate the issues you observe in your data? Can these cause any
+problems during subsequent analyses?
+## Questions about the preprocessing of data
+How many reads have been discarded after trimming? 
+How can this affect your future analyses and results? 
+How is the quality of your data after trimming? 
+What do the LEADING, TRAILING and SLIDINGWINDOW options do? 
