@@ -8,3 +8,8 @@ During this week I performed the quality control (QC) of the reads in the raw da
 Easter break
 ## Week 16 - 13/4-19/4
 I finished the trimming of the RNA-reads, and got a satisfactory result from the QC of the trimmed reads. After that I finished the assembly of the DNA-reads. 
+## Week 17 - 20/4-26/4
+Ran the binning of my contigs and performed the first assessment of the quality of my bins using CheckM.
+## Week 18 - 27/4-3/5
+Assessed the quality of the bins using MetaQuast. I also performed the functional annotation.
+## Week 19 - 4/5-10/5
