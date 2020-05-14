@@ -14,3 +14,5 @@ Ran the binning of my contigs and performed the first assessment of the quality 
 Assessed the quality of the bins using MetaQuast. I also performed the functional annotation.
 ## Week 19 - 4/5-10/5
 Prepared the scripts for the activity analysis and the phylogenetic placement. Unfortunately a maintenance on Uppmax set the schedule back a bit. 
+## Week 20 - 11/5-17/5
+Performed the analysis of activity (i.e. the mapping and the read counting) and the phylogenetic placement. 
