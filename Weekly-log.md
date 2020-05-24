@@ -16,3 +16,6 @@ Assessed the quality of the bins using MetaQuast. I also performed the functiona
 Prepared the scripts for the activity analysis and the phylogenetic placement. Unfortunately a maintenance on Uppmax set the schedule back a bit. 
 ## Week 20 - 11/5-17/5
 Performed the analysis of activity (i.e. the mapping and the read counting) and the phylogenetic placement. 
+## Week 21 - 18/5-24/5
+Performed a RPKM analysis of the read count and focused on writing the GitHub wiki.
+## Week 22 - 25/5-31/5
