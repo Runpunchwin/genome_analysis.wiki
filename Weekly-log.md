@@ -19,3 +19,4 @@ Performed the analysis of activity (i.e. the mapping and the read counting) and 
 ## Week 21 - 18/5-24/5
 Performed a RPKM analysis of the read count and focused on writing the GitHub wiki.
 ## Week 22 - 25/5-31/5
+Finalised the wiki and looked inte mapping the DNA. Sadly lack of resources made it so that the DNA mapping could not be performed. 
